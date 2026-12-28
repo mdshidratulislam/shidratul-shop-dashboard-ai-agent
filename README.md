@@ -13,7 +13,7 @@ Demo data shown in the video. Live version connects to your real shop data.
 Websites, Dashboards, AI Agents, CGI ads, Meta and Google Ads, SEO, Automation, POS and HR, Online shops. Custom built. No WordPress. No plugins. Fast.
 
 ## Live proof
-- AI shopping assistant live: https://indiansaree.shidratul.com
+- AI shopping assistant live: https://indiansaree.shidratul.com/ai-agent
 - Portfolio: https://portfolio.shidratul.com
 
 ## Contact
